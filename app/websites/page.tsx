@@ -8,7 +8,7 @@ const MAILTO = `mailto:${EMAIL}?subject=Website%20enquiry`;
 
 const title = "Websites for small businesses";
 const description =
-  "Fast, mobile-friendly websites with search basics set up, plus ongoing maintenance. Fixed quote before any work starts.";
+  "A fresh or improved website that opens quickly on phones, helps people find you on Google and makes it easy to get in touch.";
 
 export const metadata: Metadata = {
   title,
@@ -18,40 +18,56 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title, description },
 };
 
+const benefits = [
+  {
+    name: "Opens quickly",
+    text: "Pages and photos load fast, even on mobile data, so visitors do not give up and leave.",
+  },
+  {
+    name: "Easier to find",
+    text: "A better chance of showing up when people nearby search Google for what you offer.",
+  },
+  {
+    name: "Easy to contact",
+    text: "Customers can call, message, book or enquire in a tap.",
+  },
+];
+
 const services = [
   {
-    name: "New website",
+    name: "A fresh new website",
     points: [
-      "Looks right on phones first",
-      "Clear call, WhatsApp, booking or enquiry buttons",
-      "Page titles, descriptions and sitemap set up for search",
-      "Google Business Profile guidance",
+      "Designed for phones first",
+      "Your photos shown at their best, without slowing the page",
+      "Set up so Google can understand your business",
+      "Help with your Google Business Profile",
     ],
   },
   {
-    name: "Improve your current site",
+    name: "Improve the one you have",
     points: [
-      "Faster loading",
-      "Secure HTTPS connection",
-      "Mobile layout fixes",
-      "Search basics repaired",
+      "Faster pages and lighter photos",
+      "Fix security warnings that put visitors off",
+      "Make it work properly on phones",
+      "Make it easier to find on Google",
     ],
   },
   {
-    name: "Monthly care",
+    name: "Ongoing care",
     points: [
       "Updates and small content changes",
-      "Backups and uptime checks",
+      "Backups and checks that your site is online",
       "A short report in plain English",
     ],
   },
 ];
 
 const steps = [
-  "You tell me what your business needs.",
-  "I send a fixed quote and timeline.",
+  "You tell me about your business and who you want to reach.",
+  "I send a clear quote and timeline before any work starts.",
   "Most small sites are ready in days, depending on size and content.",
   "You review, I adjust, then we go live.",
+  "For the first 3 months, I watch how people find your site and make adjustments to help it perform better.",
 ];
 
 export default function WebsitesPage() {
@@ -66,11 +82,11 @@ export default function WebsitesPage() {
         </Link>
 
         <h1 className="mt-10 font-syne text-4xl md:text-5xl font-extrabold tracking-tight text-text">
-          A website that helps customers find and contact you.
+          A website that helps customers find you and choose you.
         </h1>
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-dim">
-          I build and look after websites for small businesses, anywhere in the world.
-          You deal directly with the engineer doing the work.
+          I give hotels and small businesses anywhere in the world a fresh website, or improve
+          the one they have. You deal directly with the engineer doing the work.
         </p>
         <a
           href={MAILTO}
@@ -79,7 +95,16 @@ export default function WebsitesPage() {
           <Mail className="w-4 h-4" /> Ask for a free quick review
         </a>
 
-        <section className="mt-16 grid gap-5 md:grid-cols-3">
+        <section className="mt-16 grid gap-6 md:grid-cols-3">
+          {benefits.map((benefit) => (
+            <div key={benefit.name} className="border-l-2 border-accent pl-4">
+              <h2 className="font-syne text-lg font-bold text-text">{benefit.name}</h2>
+              <p className="mt-2 text-sm leading-relaxed text-dim">{benefit.text}</p>
+            </div>
+          ))}
+        </section>
+
+        <section className="mt-12 grid gap-5 md:grid-cols-3">
           {services.map((service) => (
             <div key={service.name} className="rounded-2xl border border-border bg-surface p-6">
               <h2 className="font-syne text-lg font-bold text-text">{service.name}</h2>
@@ -103,8 +128,8 @@ export default function WebsitesPage() {
             ))}
           </ol>
           <p className="mt-6 text-sm text-muted">
-            Nobody can honestly guarantee a Google ranking. What I do is give your site a
-            sound technical start so search engines can read it properly.
+            Nobody can honestly guarantee a place on Google. What I do is give your site a
+            strong start and keep improving it based on how people actually find you.
           </p>
         </section>
 
