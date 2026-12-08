@@ -1,4 +1,4 @@
-export const SITE_URL = "https://johnedeh.com";
+export const SITE_URL = "https://www.johnedeh.com";
 export const SITE_NAME = "John Edeh";
 export const SITE_TITLE = "John Edeh | Full-Stack & DevOps Engineer";
 export const SITE_DESCRIPTION =

@@ -96,6 +96,12 @@ export function Navbar() {
             ))}
           </ul>
           <Link
+            href="/websites"
+            className="text-sm font-syne font-bold uppercase tracking-widest text-accent hover:text-accent-hover transition-colors"
+          >
+            Websites
+          </Link>
+          <Link
             href="/"
             onClick={() => trackEvent("view_switch", { to: "3d" })}
             className="flex items-center gap-2 rounded-lg bg-accent px-3.5 py-2 text-xs font-mono font-bold uppercase tracking-wider text-black transition-colors hover:bg-accent-hover"
@@ -157,6 +163,15 @@ export function Navbar() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="/websites"
+                  onClick={() => setIsOpen(false)}
+                  className="text-xl font-syne font-bold uppercase tracking-widest text-accent"
+                >
+                  Websites
+                </Link>
+              </li>
             </ul>
           </motion.div>
         )}

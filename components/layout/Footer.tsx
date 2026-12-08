@@ -68,6 +68,14 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="/websites"
+                  className="text-sm text-muted hover:text-accent transition-colors font-lora"
+                >
+                  Websites for businesses
+                </Link>
+              </li>
             </ul>
           </div>
 

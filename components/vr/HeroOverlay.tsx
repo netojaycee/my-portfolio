@@ -1,4 +1,4 @@
-import { ArrowUpRight, Download, Mail } from "lucide-react";
+import { ArrowUpRight, Download, Globe, Mail } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "@/components/ui/Icons";
 import { CONTACT, HERO } from "./content";
 import { TrackedLink } from "./TrackedLink";
@@ -55,6 +55,15 @@ export function HeroOverlay() {
           >
             <Mail className="h-4 w-4" />
             Hire me
+          </TrackedLink>
+          <TrackedLink
+            event="cta_click"
+            cta="websites"
+            href="/websites"
+            className="inline-flex items-center gap-2 rounded-lg border border-accent/50 px-4 py-2.5 font-mono text-xs font-bold uppercase tracking-wider text-accent transition-colors hover:bg-accent/10"
+          >
+            <Globe className="h-4 w-4" />
+            Websites
           </TrackedLink>
           <TrackedLink
             event="cta_click"
